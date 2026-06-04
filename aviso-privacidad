@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aviso de Privacidad | Micasafy</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        line-height:1.7;
+        color:#333;
+        max-width:1000px;
+        margin:auto;
+        padding:40px 20px;
+    }
+    h1{
+        color:#2c3e50;
+        text-align:center;
+    }
+    h2{
+        color:#4C9A9A;
+        margin-top:35px;
+    }
+    p, li{
+        font-size:16px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Aviso de Privacidad Integral de Micasafy</h1>
+
+<p><strong>Última actualización:</strong> Mayo 2026</p>
+
+<p>
+En cumplimiento con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP),
+<strong>Micasafy</strong> pone a disposición de sus usuarios el presente Aviso de Privacidad, con el objetivo de informar
+la forma en que se recaban, utilizan, almacenan y protegen los datos personales proporcionados a través de nuestra
+aplicación móvil, sitio web y demás servicios relacionados.
+</p>
+
+<h2>1. Responsable del tratamiento de datos personales</h2>
+
+<p>
+Micasafy es responsable del tratamiento de los datos personales que usted proporciona mediante la plataforma.
+</p>
+
+<p>
+Para cualquier asunto relacionado con privacidad, protección de datos o ejercicio de derechos ARCO, puede contactarnos en:
+</p>
+
+<p>
+<strong>Correo electrónico:</strong> aplugardo@micasafy.com
+</p>
+
+<h2>2. Datos personales que recopilamos</h2>
+
+<p>Para brindar nuestros servicios podremos recopilar los siguientes datos:</p>
+
+<ul>
+<li>Nombre completo.</li>
+<li>Fotografía de perfil.</li>
+<li>Correo electrónico.</li>
+<li>Número telefónico.</li>
+<li>Fecha de nacimiento.</li>
+<li>Dirección o ubicación del servicio.</li>
+<li>Coordenadas geográficas cuando sean necesarias para la prestación del servicio.</li>
+<li>Información de autenticación mediante correo electrónico o proveedores autorizados como Google.</li>
+<li>Identificadores de clientes y cuentas generados por plataformas de pago.</li>
+</ul>
+
+<p>
+Micasafy no almacena números completos de tarjetas bancarias, códigos de seguridad ni información financiera sensible.
+Los pagos son procesados mediante proveedores especializados.
+</p>
+
+<h2>3. Finalidades del tratamiento de datos</h2>
+
+<p>Sus datos personales serán utilizados para:</p>
+
+<ul>
+<li>Crear y administrar cuentas de usuario.</li>
+<li>Permitir la solicitud y contratación de servicios.</li>
+<li>Conectar clientes con prestadores de servicios registrados en la plataforma.</li>
+<li>Procesar pagos y cobros.</li>
+<li>Gestionar solicitudes, cotizaciones y contraofertas.</li>
+<li>Facilitar la comunicación entre clientes y prestadores.</li>
+<li>Brindar soporte técnico y atención al usuario.</li>
+<li>Prevenir actividades fraudulentas o ilícitas.</li>
+<li>Cumplir obligaciones legales aplicables.</li>
+</ul>
+
+<p>Asimismo, podremos utilizar la información para:</p>
+
+<ul>
+<li>Mejorar la experiencia de uso de la plataforma.</li>
+<li>Realizar análisis estadísticos internos.</li>
+<li>Desarrollar nuevas funcionalidades y servicios.</li>
+<li>Enviar información relacionada con actualizaciones importantes de la plataforma.</li>
+</ul>
+
+<h2>4. Transferencia de datos personales</h2>
+
+<p>
+Micasafy podrá compartir información únicamente cuando sea necesario para la prestación de los servicios ofrecidos.
+</p>
+
+<p>Entre los proveedores utilizados por la plataforma se encuentran:</p>
+
+<ul>
+<li>Google Firebase.</li>
+<li>Google Authentication.</li>
+<li>Google Maps Platform.</li>
+<li>Stripe para procesamiento de pagos.</li>
+</ul>
+
+<p>
+También podremos compartir información cuando exista un requerimiento legal por parte de autoridades competentes.
+</p>
+
+<p>
+Micasafy no vende, renta ni comercializa información personal de sus usuarios.
+</p>
+
+<h2>5. Ubicación y geolocalización</h2>
+
+<p>
+Para facilitar la prestación de servicios cercanos y mejorar la experiencia dentro de la aplicación,
+Micasafy puede recopilar información de ubicación del dispositivo cuando el usuario otorgue autorización expresa.
+</p>
+
+<p>
+La ubicación será utilizada únicamente para fines relacionados con la operación de los servicios solicitados.
+</p>
+
+<h2>6. Seguridad de la información</h2>
+
+<p>
+Micasafy implementa medidas técnicas, administrativas y organizativas razonables para proteger los datos personales
+contra pérdida, uso indebido, acceso no autorizado, alteración o destrucción.
+</p>
+
+<p>
+No obstante, ningún sistema tecnológico puede garantizar seguridad absoluta.
+</p>
+
+<h2>7. Derechos ARCO</h2>
+
+<p>
+Usted tiene derecho a:
+</p>
+
+<ul>
+<li>Acceder a sus datos personales.</li>
+<li>Rectificar información incorrecta o desactualizada.</li>
+<li>Cancelar sus datos cuando proceda legalmente.</li>
+<li>Oponerse al tratamiento de sus datos para determinadas finalidades.</li>
+</ul>
+
+<p>
+Para ejercer cualquiera de estos derechos deberá enviar una solicitud a:
+</p>
+
+<p>
+<strong>aplugardo@micasafy.com</strong>
+</p>
+
+<p>
+La solicitud deberá contener:
+</p>
+
+<ul>
+<li>Nombre completo del titular.</li>
+<li>Medio para recibir respuesta.</li>
+<li>Descripción clara de la solicitud.</li>
+<li>Documento que acredite identidad.</li>
+</ul>
+
+<h2>8. Revocación del consentimiento</h2>
+
+<p>
+Usted podrá revocar en cualquier momento el consentimiento otorgado para el tratamiento de sus datos personales,
+siempre que no exista una obligación legal que requiera conservarlos.
+</p>
+
+<h2>9. Conservación de los datos</h2>
+
+<p>
+Los datos personales serán conservados únicamente durante el tiempo necesario para cumplir las finalidades descritas
+en este Aviso de Privacidad y las obligaciones legales correspondientes.
+</p>
+
+<h2>10. Menores de edad</h2>
+
+<p>
+Los servicios de Micasafy están dirigidos exclusivamente a personas mayores de edad con capacidad legal para contratar.
+</p>
+
+<h2>11. Cambios al presente aviso</h2>
+
+<p>
+Micasafy podrá modificar este Aviso de Privacidad en cualquier momento para adaptarlo a cambios normativos,
+operativos o tecnológicos.
+</p>
+
+<p>
+Las modificaciones serán publicadas en:
+</p>
+
+<ul>
+<li>La aplicación móvil de Micasafy.</li>
+<li>El sitio web oficial de Micasafy.</li>
+</ul>
+
+<h2>12. Aceptación</h2>
+
+<p>
+Al utilizar la aplicación, sitio web o cualquier servicio ofrecido por Micasafy,
+usted reconoce haber leído, comprendido y aceptado los términos establecidos en el presente Aviso de Privacidad.
+</p>
+
+<hr>
+
+<p style="text-align:center;">
+<strong>MICASAFY</strong><br>
+Ayuda confiable, precio justo y pago seguro, directo en tu hogar.
+</p>
+
+</body>
+</html>
